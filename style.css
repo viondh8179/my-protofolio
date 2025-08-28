@@ -1,0 +1,155 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f9fff9;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background: #004d00;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+.logo span {
+  color: #00ff88;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+.nav-links li {
+  margin: 0 15px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #00ff88;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 40px;
+  background: linear-gradient(to right, #004d00, #00b36b);
+  color: white;
+}
+.hero-text h1 {
+  font-size: 40px;
+}
+.hero-text span {
+  color: #00ff88;
+}
+.hero-text p {
+  margin: 15px 0;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00ff88;
+  color: #004d00;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: white;
+  color: #004d00;
+}
+.hero-img img {
+  width: 280px;
+  border-radius: 50%;
+  border: 5px solid #00ff88;
+}
+
+/* Sections */
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+section h2 {
+  color: #004d00;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Skills */
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.skills li {
+  background: #e6ffe6;
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #00b36b;
+}
+
+/* Projects */
+.project-card {
+  background: #f0fff0;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 100, 0, 0.2);
+}
+
+/* Internships */
+.internships ul {
+  list-style: none;
+}
+.internships li {
+  margin: 10px 0;
+}
+
+/* Contact */
+.contact p {
+  margin: 8px 0;
+}
+.contact a {
+  color: #004d00;
+  font-weight: bold;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #004d00;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
